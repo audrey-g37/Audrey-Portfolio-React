@@ -1,29 +1,22 @@
 {
   "files": {
-    "main.css": "/Audrey-Portfolio-React/static/css/main.8a5f67eb.chunk.css",
-    "main.js": "/Audrey-Portfolio-React/static/js/main.4e454a86.chunk.js",
-    "main.js.map": "/Audrey-Portfolio-React/static/js/main.4e454a86.chunk.js.map",
-    "runtime-main.js": "/Audrey-Portfolio-React/static/js/runtime-main.ad8bdce2.js",
-    "runtime-main.js.map": "/Audrey-Portfolio-React/static/js/runtime-main.ad8bdce2.js.map",
-    "static/js/2.96f068f7.chunk.js": "/Audrey-Portfolio-React/static/js/2.96f068f7.chunk.js",
-    "static/js/2.96f068f7.chunk.js.map": "/Audrey-Portfolio-React/static/js/2.96f068f7.chunk.js.map",
-    "static/js/3.dc3a170f.chunk.js": "/Audrey-Portfolio-React/static/js/3.dc3a170f.chunk.js",
-    "static/js/3.dc3a170f.chunk.js.map": "/Audrey-Portfolio-React/static/js/3.dc3a170f.chunk.js.map",
+    "main.css": "/Audrey-Portfolio-React/static/css/main.95f4bd06.css",
+    "main.js": "/Audrey-Portfolio-React/static/js/main.40252f19.js",
+    "static/js/787.9a7b483a.chunk.js": "/Audrey-Portfolio-React/static/js/787.9a7b483a.chunk.js",
+    "static/media/Employee-Tracker-Demo.gif": "/Audrey-Portfolio-React/static/media/Employee-Tracker-Demo.dcffe92b56d99b505697.gif",
+    "static/media/README-Generator-Demo.gif": "/Audrey-Portfolio-React/static/media/README-Generator-Demo.efca7fcc46b79c25dcea.gif",
+    "static/media/grip-screenshot.png": "/Audrey-Portfolio-React/static/media/grip-screenshot.cbccdb3448b43439bd37.png",
+    "static/media/team-generator-screenshot.png": "/Audrey-Portfolio-React/static/media/team-generator-screenshot.e0f4ab88131726c26808.png",
+    "static/media/Self.png": "/Audrey-Portfolio-React/static/media/Self.e23503dea3734cafd414.png",
+    "static/media/SS-customization.png": "/Audrey-Portfolio-React/static/media/SS-customization.6acaa8d71ca76d035593.png",
+    "static/media/password-generator-screenshot.png": "/Audrey-Portfolio-React/static/media/password-generator-screenshot.51c2c2259828983c8ff1.png",
     "index.html": "/Audrey-Portfolio-React/index.html",
-    "static/css/main.8a5f67eb.chunk.css.map": "/Audrey-Portfolio-React/static/css/main.8a5f67eb.chunk.css.map",
-    "static/js/2.96f068f7.chunk.js.LICENSE.txt": "/Audrey-Portfolio-React/static/js/2.96f068f7.chunk.js.LICENSE.txt",
-    "static/media/Employee-Tracker-Demo.dcffe92b.gif": "/Audrey-Portfolio-React/static/media/Employee-Tracker-Demo.dcffe92b.gif",
-    "static/media/README-Generator-Demo.efca7fcc.gif": "/Audrey-Portfolio-React/static/media/README-Generator-Demo.efca7fcc.gif",
-    "static/media/SS-customization.6acaa8d7.png": "/Audrey-Portfolio-React/static/media/SS-customization.6acaa8d7.png",
-    "static/media/Self.e23503de.png": "/Audrey-Portfolio-React/static/media/Self.e23503de.png",
-    "static/media/grip-screenshot.cbccdb34.png": "/Audrey-Portfolio-React/static/media/grip-screenshot.cbccdb34.png",
-    "static/media/password-generator-screenshot.51c2c225.png": "/Audrey-Portfolio-React/static/media/password-generator-screenshot.51c2c225.png",
-    "static/media/team-generator-screenshot.e0f4ab88.png": "/Audrey-Portfolio-React/static/media/team-generator-screenshot.e0f4ab88.png"
+    "main.95f4bd06.css.map": "/Audrey-Portfolio-React/static/css/main.95f4bd06.css.map",
+    "main.40252f19.js.map": "/Audrey-Portfolio-React/static/js/main.40252f19.js.map",
+    "787.9a7b483a.chunk.js.map": "/Audrey-Portfolio-React/static/js/787.9a7b483a.chunk.js.map"
   },
   "entrypoints": [
-    "static/js/runtime-main.ad8bdce2.js",
-    "static/js/2.96f068f7.chunk.js",
-    "static/css/main.8a5f67eb.chunk.css",
-    "static/js/main.4e454a86.chunk.js"
+    "static/css/main.95f4bd06.css",
+    "static/js/main.40252f19.js"
   ]
 }
