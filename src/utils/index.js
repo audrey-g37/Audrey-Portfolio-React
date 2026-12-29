@@ -83,28 +83,28 @@ export const projects = [
 
 export const linkLabels = [
 	{
-		text: `Github`,
-		tooltipText: 'Former Employment',
-		icon: <Github />,
-		url: 'https://github.com/fmc-audrey'
-	},
-	{
-		text: `Github`,
-		tooltipText: 'Personal',
-		icon: <Github />,
-		url: 'https://github.com/audrey-g37'
+		text: `LinkedIn`,
+		tooltipText: 'My LinkedIn',
+		icon: <Linkedin />,
+		url: 'https://www.linkedin.com/in/audreygillies37/',
+		header: true,
+		footer: true
 	},
 	{
 		text: `audrey.gillies@gmail.com`,
 		tooltipText: 'Contact Me',
 		icon: <Mailbox2 />,
-		onClick: () => {}
+		onClick: () => {},
+		header: false,
+		footer: true
 	},
 	{
-		text: `LinkedIn`,
-		tooltipText: 'My LinkedIn',
-		icon: <Linkedin />,
-		url: 'https://www.linkedin.com/in/audreygillies37/'
+		text: `Github`,
+		tooltipText: 'Personal',
+		icon: <Github />,
+		url: 'https://github.com/audrey-g37',
+		header: false,
+		footer: true
 	}
 ];
 
