@@ -83,11 +83,11 @@ export const projects = [
 
 export const linkLabels = [
 	{
-		text: `Github`,
-		tooltipText: 'Personal',
-		icon: <Github />,
-		url: 'https://github.com/audrey-g37',
-		header: false,
+		text: `LinkedIn`,
+		tooltipText: 'My LinkedIn',
+		icon: <Linkedin />,
+		url: 'https://www.linkedin.com/in/audreygillies37/',
+		header: true,
 		footer: true
 	},
 	{
@@ -99,11 +99,11 @@ export const linkLabels = [
 		footer: true
 	},
 	{
-		text: `LinkedIn`,
-		tooltipText: 'My LinkedIn',
-		icon: <Linkedin />,
-		url: 'https://www.linkedin.com/in/audreygillies37/',
-		header: true,
+		text: `Github`,
+		tooltipText: 'Personal',
+		icon: <Github />,
+		url: 'https://github.com/audrey-g37',
+		header: false,
 		footer: true
 	}
 ];
