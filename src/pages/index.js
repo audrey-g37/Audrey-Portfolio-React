@@ -3,6 +3,7 @@ import Header from '../components/Header';
 import About from './About';
 import Contact from './Contact';
 import Project from './Project';
+import Skills from './Skills';
 import AboutLinks from '../components/AboutLinks';
 import { linkLabels } from '../utils';
 import { navLabels } from '../utils';
@@ -12,8 +13,9 @@ const MainView = () => {
 	const pageViews = {
 		Projects: (
 			<>
-				<Project />
 				<About />
+				<Project />
+				<Skills />
 			</>
 		),
 		Contact: <Contact />
