@@ -84,12 +84,6 @@ export const projects = [
 export const linkLabels = [
 	{
 		text: `Github`,
-		tooltipText: 'Former Employment',
-		icon: <Github />,
-		url: 'https://github.com/fmc-audrey'
-	},
-	{
-		text: `Github`,
 		tooltipText: 'Personal',
 		icon: <Github />,
 		url: 'https://github.com/audrey-g37'
