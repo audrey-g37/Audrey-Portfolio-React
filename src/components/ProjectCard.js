@@ -3,8 +3,17 @@ import { Card, NavLink, Tooltip, OverlayTrigger } from 'react-bootstrap';
 import { Github } from 'react-bootstrap-icons';
 
 const ProjectCard = ({ projectObj = {} }) => {
-	const { title, githubParams, image, description, details, demoLink, video, demoAccount } =
-		projectObj;
+	const {
+		title,
+		githubParams,
+		image,
+		description,
+		details,
+		devDetails,
+		demoLink,
+		video,
+		demoAccount
+	} = projectObj;
 	const linkToDemo = (
 		<NavLink href={demoLink} target='_blank' className='is-link'>
 			<OverlayTrigger
@@ -61,6 +70,16 @@ const ProjectCard = ({ projectObj = {} }) => {
 						<hr />
 						<Card.Text>
 							{details.map((item, index) => (
+								<li key={index}>{item}</li>
+							))}
+						</Card.Text>
+					</>
+				)}
+				{devDetails && (
+					<>
+						<hr />
+						<Card.Text>
+							{devDetails.map((item, index) => (
 								<li key={index}>{item}</li>
 							))}
 						</Card.Text>
