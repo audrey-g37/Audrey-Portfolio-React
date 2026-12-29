@@ -86,19 +86,25 @@ export const linkLabels = [
 		text: `Github`,
 		tooltipText: 'Personal',
 		icon: <Github />,
-		url: 'https://github.com/audrey-g37'
+		url: 'https://github.com/audrey-g37',
+		header: false,
+		footer: true
 	},
 	{
 		text: `audrey.gillies@gmail.com`,
 		tooltipText: 'Contact Me',
 		icon: <Mailbox2 />,
-		onClick: () => {}
+		onClick: () => {},
+		header: false,
+		footer: true
 	},
 	{
 		text: `LinkedIn`,
 		tooltipText: 'My LinkedIn',
 		icon: <Linkedin />,
-		url: 'https://www.linkedin.com/in/audreygillies37/'
+		url: 'https://www.linkedin.com/in/audreygillies37/',
+		header: true,
+		footer: true
 	}
 ];
 

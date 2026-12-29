@@ -39,9 +39,7 @@ const Header = ({ activeKey, handlePageChange, navLabels }) => {
 					<Col xs={1} md={5} lg={3}>
 						<div id='icons'>
 							<AboutLinks
-								linkLabels={linkLabels.filter(
-									(label) => !label.text.includes('gmail')
-								)}
+								linkLabels={linkLabels.filter((label) => label.header === true)}
 								useIcon={true}
 								handlePageChange={handlePageChange}
 							/>

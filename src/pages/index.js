@@ -34,7 +34,10 @@ const MainView = () => {
 			/>
 			{pageViews[pageViewText]}
 			<div id='footer'>
-				<AboutLinks linkLabels={linkLabels} handlePageChange={setPageView} />
+				<AboutLinks
+					linkLabels={linkLabels.filter((label) => label.footer === true)}
+					handlePageChange={setPageView}
+				/>
 			</div>
 		</>
 	);
