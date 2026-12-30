@@ -1,12 +1,7 @@
 import { Github, Linkedin, Mailbox2 } from 'react-bootstrap-icons';
 
 // project imports
-import PasswordGenImg from '../images/password-generator-screenshot.png';
-import TeamGenImg from '../images/team-generator-screenshot.png';
-import EmployeeDemo from '../images/Employee-Tracker-Demo.gif';
-import READMEDemo from '../images/README-Generator-Demo.gif';
 import GripImg from '../images/grip-screenshot.png';
-import SSImg from '../images/SS-customization.png';
 
 export const projects = [
 	{
