@@ -1,14 +1,14 @@
 :root {
-	--white: rgb(255, 255, 255);
-	--black: rgb(0, 0, 0);
+	--white: #ffffff;
+	--black: #000000;
 
-	--dark3: rgb(173, 173, 173);
-	--light3: rgb(226, 226, 226);
+	--dark3: #adadad;
+	--light3: #f7f5f0;
 
-	--dark1: #4b9992;
-	--light1: #87e6de;
+	--dark1: #202a35;
+	--light1: #a8b5a0;
 
-	--contrast2: #e6a687;
+	--contrast2: #d9c9b5;
 	--contrast1: #995a3c;
 }
 
