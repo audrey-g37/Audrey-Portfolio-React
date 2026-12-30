@@ -24,11 +24,6 @@
 	text-decoration: underline;
 }
 
-#contact-form a:hover {
-	color: var(--light1);
-	text-decoration: underline;
-}
-
 #contact-form .send-btn {
 	justify-content: flex-end;
 }
