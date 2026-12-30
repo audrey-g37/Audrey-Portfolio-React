@@ -8,7 +8,9 @@
 	font-size: 1.25em;
 	color: var(--white);
 	text-decoration: underline 0.125em var(--white);
-	transition: color 0.15s ease-in-out, text-decoration 0.15s ease-in-out;
+	transition:
+		color 0.15s ease-in-out,
+		text-decoration 0.15s ease-in-out;
 }
 
 #footer .nav a:hover,

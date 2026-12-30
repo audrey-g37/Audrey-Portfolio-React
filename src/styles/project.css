@@ -33,7 +33,7 @@
 }
 
 #project .is-link:hover {
-	color: var(--contrast2);
+	color: var(--contrast1);
 }
 
 @media (max-width: 768px) {
