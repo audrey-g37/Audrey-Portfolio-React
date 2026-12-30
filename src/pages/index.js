@@ -8,6 +8,8 @@ import AboutLinks from '../components/AboutLinks';
 import { linkLabels } from '../utils';
 import { navLabels } from '../utils';
 
+const isMobile = window.matchMedia('(max-width: 425px').matches;
+
 const MainView = () => {
 	const [pageViewText, setPageViewText] = useState('Projects');
 	const pageViews = {
@@ -39,6 +41,7 @@ const MainView = () => {
 				<AboutLinks
 					linkLabels={linkLabels.filter((label) => label.footer === true)}
 					handlePageChange={setPageView}
+					useIcon={isMobile}
 				/>
 			</div>
 		</>
