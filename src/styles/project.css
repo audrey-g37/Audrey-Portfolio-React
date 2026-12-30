@@ -6,6 +6,7 @@
 #project .card {
 	border: solid 0.1em var(--dark3);
 	margin: 0.5em 0;
+	background-color: var(--light3);
 }
 
 #project .card-text li {
@@ -33,7 +34,7 @@
 }
 
 #project .is-link:hover {
-	color: var(--contrast2);
+	color: var(--contrast1);
 }
 
 @media (max-width: 768px) {
